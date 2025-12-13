@@ -207,7 +207,7 @@ def solve_transport(costs, supplies, demands):
 # HEADER
 # =======================
 
-st.markdown('<div class="main-header">📚 Public Library Resource Allocation System</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-header"> Public Library Resource Allocation System</div>', unsafe_allow_html=True)
 st.markdown('<p style="text-align:center; font-size:1.1rem; color:#555;">Operations Research Project | Linear Programming · Assignment · Transportation</p>', unsafe_allow_html=True)
 
 # =======================
@@ -286,10 +286,10 @@ with st.sidebar:
 # =======================
 
 main_tab1, main_tab2, main_tab3, main_tab4 = st.tabs([
-    "🎯 Linear Programming", 
-    "👥 Assignment Problem", 
-    "🚚 Transportation Problem",
-    "📊 Sensitivity Analysis"
+    " Linear Programming", 
+    " Assignment Problem", 
+    " Transportation Problem",
+    " Sensitivity Analysis"
 ])
 
 # =======================
